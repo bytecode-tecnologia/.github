@@ -228,8 +228,8 @@ CRM de administração de aluguel.
     <td valign="top"><a href="https://dolt.com.br">dolt.com.br</a></td>
   </tr>
   <tr>
-    <td valign="top"><strong>Documentação da Dolt</strong></td>
-    <td valign="top"><a href="https://dolt.com.br/documentacao">Abrir a documentação</a></td>
+    <td valign="top"><strong>Guia da Dolt</strong></td>
+    <td valign="top"><a href="https://dolt.com.br/documentacao">Ler a documentação</a></td>
   </tr>
   <tr>
     <td valign="top"><strong>Suporte Dolt</strong></td>
