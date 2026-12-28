@@ -20,7 +20,7 @@ Tratamos inteligência artificial como parte do sistema, com a mesma exigência 
 Como trabalhamos, formas de contratação e contato em [www.bytecode.company](https://www.bytecode.company).
 
 <p align="center">
-  <img src="imagens/ecossistema.svg" alt="Ecossistema da Bytecode: serviços com IA, o site institucional e a plataforma Dolt com Dolt Imob, Dolt Locação e Dolt Mobile" width="100%">
+  <img src="imagens/ecossistema-logo-nova.svg" alt="Ecossistema da Bytecode: serviços com IA, o site institucional e a plataforma Dolt com Dolt Imob, Dolt Locação e Dolt Mobile" width="100%">
 </p>
 
 ## Dolt
