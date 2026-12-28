@@ -41,8 +41,6 @@ Tratamos inteligência artificial como parte do sistema, com a mesma exigência 
 
 Conheça nossa forma de trabalho e os modelos de contratação em [www.bytecode.company](https://www.bytecode.company).
 
-## Ecossistema
-
 <p align="center">
   <img src="imagens/ecossistema-logo-nova.svg" alt="Ecossistema da Bytecode: serviços com IA, o site institucional e a plataforma Dolt com Dolt Imob, Dolt Locação e Dolt Mobile" width="100%">
 </p>
@@ -231,7 +229,7 @@ CRM de administração de aluguel.
   </tr>
   <tr>
     <td valign="top"><strong>Documentação da Dolt</strong></td>
-    <td valign="top"><a href="https://dolt.com.br/documentacao">dolt.com.br/documentacao</a></td>
+    <td valign="top"><a href="https://dolt.com.br/documentacao">Abrir a documentação</a></td>
   </tr>
   <tr>
     <td valign="top"><strong>Suporte Dolt</strong></td>
