@@ -10,7 +10,7 @@ Tratamos inteligência artificial como parte do sistema, com a mesma exigência 
 
 <table>
   <tr>
-    <th align="left" width="260">Frente</th>
+    <th align="left" width="30%">Frente</th>
     <th align="left" width="740">O que entrega</th>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ A Dolt reúne em um só lugar o que a operação da imobiliária hoje espalha em
 
 <table>
   <tr>
-    <th align="left" width="260">Produto</th>
+    <th align="left" width="30%">Produto</th>
     <th align="left" width="740">O que resolve</th>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ CRM de vendas para imobiliárias.
 
 <table>
   <tr>
-    <th align="left" width="260">Recurso</th>
+    <th align="left" width="30%">Recurso</th>
     <th align="left" width="740">Como funciona</th>
   </tr>
   <tr>
@@ -117,7 +117,7 @@ CRM de administração de aluguel.
 
 <table>
   <tr>
-    <th align="left" width="260">Recurso</th>
+    <th align="left" width="30%">Recurso</th>
     <th align="left" width="740">Como funciona</th>
   </tr>
   <tr>
@@ -158,7 +158,7 @@ CRM de administração de aluguel.
 
 <table>
   <tr>
-    <th align="left" width="260">Recurso</th>
+    <th align="left" width="30%">Recurso</th>
     <th align="left" width="740">Como funciona</th>
   </tr>
   <tr>
@@ -191,7 +191,7 @@ CRM de administração de aluguel.
 
 <table>
   <tr>
-    <th align="left" width="260">Etapa</th>
+    <th align="left" width="30%">Etapa</th>
     <th align="left" width="740">O que acontece</th>
   </tr>
   <tr>
@@ -212,7 +212,7 @@ CRM de administração de aluguel.
 
 <table>
   <tr>
-    <th align="left" width="260">Assunto</th>
+    <th align="left" width="30%">Assunto</th>
     <th align="left" width="740">Canal</th>
   </tr>
   <tr>
@@ -245,7 +245,7 @@ CRM de administração de aluguel.
 
 <table>
   <tr>
-    <th align="left" width="260">Dado</th>
+    <th align="left" width="30%">Dado</th>
     <th align="left" width="740">Informação</th>
   </tr>
   <tr>
